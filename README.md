@@ -91,6 +91,8 @@ SOURCE database/schema.sql;
 SOURCE database/seed.sql;
 ```
 
+Nếu đã nạp dữ liệu mẫu và thấy chữ bị lỗi như `├üo Blazer`, hãy chạy `SOURCE database/repair_seed_utf8.sql;` trong MySQL từ thư mục gốc dự án. Tập lệnh chỉ sửa các giá trị khớp với dữ liệu mẫu bị đọc nhầm theo bảng mã CP850. Không cần nạp lại `seed.sql`.
+
 ### 3. Cấu hình & Chạy Backend (Spring Boot)
 Tệp cấu hình tại `backend/src/main/resources/application.yml`. Mặc định kết nối:
 - `url: jdbc:mysql://localhost:3306/clothing_store`

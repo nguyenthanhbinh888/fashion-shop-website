@@ -2,6 +2,7 @@
 -- DỮ LIỆU KHỞI TẠO HỆ THỐNG THỜI TRANG CAO CẤP (CLOTHING STORE)
 -- ============================================================
 
+SET NAMES utf8mb4;
 USE `clothing_store`;
 
 -- 1. SEED TÀI KHOẢN (Mật khẩu mặc định: admin123 và customer123)
